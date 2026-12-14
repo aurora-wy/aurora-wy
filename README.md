@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi there 💙
 
-<!--
-**aurora-wy/aurora-wy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering undergrad at Fudan University.
 
-Here are some ideas to get you started:
+Curious about how things work, occasionally why they don't.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Always open to conversations about tech and ideas.
+
+---
+
+<p align="center">
+  <img src="https://img.shields.io/badge/No_commit_is_guaranteed_to_be_GPT--free.-002FA7?style=for-the-badge" />
+</p>
