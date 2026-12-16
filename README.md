@@ -4,8 +4,6 @@
 
 Software Engineering undergrad at Fudan University.
 
-Struggling with labs and projects. Play hard and play hard.
-
 Curious about how things work, occasionally why they don't.
 
 Always open to conversations about tech and ideas.
